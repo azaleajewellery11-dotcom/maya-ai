@@ -1,0 +1,6 @@
+{
+  "name": "Maya AI OS",
+  "description": "Next-generation futuristic AI Operating System, Voice Assistant, and Companion",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
